@@ -1,7 +1,5 @@
 This example shows how to read a profile and display it in a dashboard chart.
 
-**Note: Please install from GitHub to use `getProfile`**
-
 ![getprofile](https://user-images.githubusercontent.com/5056710/48904251-0d2a1b80-ee5e-11e8-9fb8-dafb571a14ef.png)
 
 ![profile-chart](https://user-images.githubusercontent.com/5056710/48904258-10250c00-ee5e-11e8-8361-c642c020fdc8.png)
