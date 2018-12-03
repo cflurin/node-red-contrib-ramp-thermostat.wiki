@@ -2,6 +2,8 @@ This flow simulate the temperature trend depending on the profile and the time f
 
 **Note**: you need to install `node-red-dashboard` and `node-red-contrib-dsm`
 
+The charts data are persistent, see also: [Persist-chart-data-over-Node-Red-restart](https://github.com/cflurin/node-red-contrib-dsm/wiki/Persist-chart-data-over-Node-Red-restart)
+
 ![simulation](https://user-images.githubusercontent.com/5056710/49388013-65e19a00-f723-11e8-9bd4-adf4e3e08e14.png)
 
 ![charts](https://user-images.githubusercontent.com/5056710/49403402-f5e80980-f74c-11e8-8dc2-1e8f5874e5b4.png)
