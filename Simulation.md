@@ -4,6 +4,8 @@ This flow simulate the temperature trend depending on the profile and the time f
 
 ![simulation](https://user-images.githubusercontent.com/5056710/49388013-65e19a00-f723-11e8-9bd4-adf4e3e08e14.png)
 
+![charts](https://user-images.githubusercontent.com/5056710/49403402-f5e80980-f74c-11e8-8dc2-1e8f5874e5b4.png)
+
 ### Flow
 
 ```
