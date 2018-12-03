@@ -1,4 +1,5 @@
 This flow simulate the temperature trend depending on the profile and the time for a day period.
+It also uses the hysteresis setting to avoid frequently turning on/off.
 
 **Note**: you need to install `node-red-dashboard` and `node-red-contrib-dsm`
 
