@@ -7,10 +7,10 @@ The chart shows the target temperature for following settings:
 
 ```sh
 day time: 07:00 until 19:00
-day temp: 20 °C
+day temp: 20°C
 
 night time: 19:00 until 07:00
-day temp: 18 °C
+day temp: 18°C
 ```
 ![basiconoff](https://user-images.githubusercontent.com/5056710/49441599-4e5bed00-f7c7-11e8-8f6c-f37ccb48f4f0.png)
 
