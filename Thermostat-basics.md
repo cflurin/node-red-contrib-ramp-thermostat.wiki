@@ -17,7 +17,7 @@ This means that at 07:00 the target (setpoint) is set to 20°C until 19:00 where
 
 But the actual temperature is obviously not the same as the target, the actual temperature will increase/decrease until the actual temperature is equal to the target one.
 
-How long it takes, depends on your house construction and on the outdoor temperature. So the chart may look as follow:
+How long it takes, depends on the house construction and on the outdoor temperature. So the chart may look as follow:
  
 ![basiconofftemp](https://user-images.githubusercontent.com/5056710/49441604-50be4700-f7c7-11e8-9838-0a988be90d36.png)
 
