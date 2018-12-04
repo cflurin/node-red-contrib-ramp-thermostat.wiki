@@ -30,9 +30,8 @@ It works like a programmable thermostat with an additional ramp (gradient), gene
 
 Let's take a look at these two scenarios:
 
-**Scenario A:** outdoor temperature = 5°C (temperature difference indoor - outdoor = 15°C)
-
-**Scenario B:** outdoor temperature = -10°C (temperature difference indoor - outdoor = 30°C)
+- **Scenario A:** outdoor temperature = 5°C (temperature difference indoor - outdoor = 15°C)
+- **Scenario B:** outdoor temperature = -10°C (temperature difference indoor - outdoor = 30°C)
 
 ## Scenarion A) 
 
