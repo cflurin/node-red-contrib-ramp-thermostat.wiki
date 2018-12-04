@@ -33,13 +33,13 @@ Let's take a look at these two scenarios:
 - **Scenario A:** outdoor temperature = 5°C (temperature difference indoor - outdoor = 15°C)
 - **Scenario B:** outdoor temperature = -10°C (temperature difference indoor - outdoor = 30°C)
 
-## Scenarion A) 
+## Scenario A) 
 
 ![standard 5](https://user-images.githubusercontent.com/5056710/49443975-202ddb80-f7ce-11e8-9c10-8f5ef0de43dd.png)
 
 In the morning the heating will start at approx. 06:15 and takes approx. 2 hours to reach 20°C until approx. 08:00.
 
-## Scenarion B)
+## Scenario B)
 
 ![standard-10](https://user-images.githubusercontent.com/5056710/49443983-258b2600-f7ce-11e8-9453-84984ad31397.png)
 
