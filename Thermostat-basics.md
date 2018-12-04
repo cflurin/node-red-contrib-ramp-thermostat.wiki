@@ -1,5 +1,4 @@
-First let's see how a mechanical thermostat works, generally you can set the day/night temperature and the 
-start/end time. 
+First let's see how a programmable (mechanical) thermostat works, generally you can set the day/night temperature and the start/end time. There are several types but the basic function is almost similar to all.
 
 ![mechanicalthermostat](https://user-images.githubusercontent.com/5056710/49441963-5700f300-f7c8-11e8-97a6-866ce10ba42f.jpg)
 
@@ -46,6 +45,10 @@ In the morning the heating will start at approx. 06:15 and takes approx. 2 hours
 ![standard-10](https://user-images.githubusercontent.com/5056710/49443983-258b2600-f7ce-11e8-9453-84984ad31397.png)
 
 When the outdoor temperature is lower the room temperature is also lower in the morning because of the greater temperature difference and therefore the greater thermal loss.
-So the heating has to start earlier in the morning e.g. at approx. 04:30 and takes approx. 3.5 hours to reach 20°C  until approx. 08:00. `Our goal is to reach a room temperature of 20°C at 08:00 independently of the outdoor temperature.`
+So the heating has to start earlier in the morning e.g. at approx. 04:30 and takes approx. 3.5 hours to reach 20°C  until approx. 08:00.
 
-In the evening the target is set to 18°C, that means the actual temperature decreases until 18°C. How long it takes, depends on the house construction and on the outdoor temperature. We want also to save energy during the night and not to reach the target temperature of 18°C as soon as possible.
+**`Our goal is to reach a room temperature of 20°C at 08:00 independently of the outdoor temperature.`**
+
+In the evening the target is set to 18°C, that means the actual temperature decreases until 18°C. How long it takes, depends again on the house construction and on the outdoor temperature.
+
+**`We want also to save energy during the night and not to reach the target temperature of 18°C as soon as possible.`**
