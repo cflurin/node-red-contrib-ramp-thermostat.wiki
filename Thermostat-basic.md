@@ -19,6 +19,14 @@ This means that at 07:00 the target (setpoint) is set to 20°C until 19:00 where
 But the actual temperature is obviously not the same as the target, the actual temp will increase/decrease until the actual temp is equal to the target.
 
 How long it takes, depends on your house construction and on the outdoor temperature. So the chart may look as follow:
-
  
 ![basiconofftemp](https://user-images.githubusercontent.com/5056710/49441604-50be4700-f7c7-11e8-9838-0a988be90d36.png)
+
+How does the ramp-thermostat work?
+
+It works like a programmable thermostat with an additional ramp (gradient) generally used when the heating is turned on. Let's take a look at two scenarios:
+
+A) outdoor temperature = 5°C
+B) outdoor temperature = 6°C
+
+....
