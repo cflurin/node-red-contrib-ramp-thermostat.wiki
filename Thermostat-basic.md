@@ -24,9 +24,26 @@ How long it takes, depends on your house construction and on the outdoor tempera
 
 How does the ramp-thermostat work?
 
-It works like a programmable thermostat with an additional ramp (gradient) generally used when the heating is turned on. Let's take a look at two scenarios:
+It works like a programmable thermostat with an additional ramp (gradient), generally used when the heating is turned on. 
 
-A) outdoor temperature = 5°C
-B) outdoor temperature = 6°C
+![standard](https://user-images.githubusercontent.com/5056710/49443971-1dcb8180-f7ce-11e8-9b32-ed1cc35d8db3.png)
 
-....
+
+Let's take a look at these two scenarios:
+
+A) outdoor temperature = 5°C (temperature difference indoor - outdoor is 15°C)
+
+B) outdoor temperature = -10°C (temperature difference indoor - outdoor is 30°C)
+
+Scenarion A) 
+
+![standard 5](https://user-images.githubusercontent.com/5056710/49443975-202ddb80-f7ce-11e8-9c10-8f5ef0de43dd.png)
+
+In the morning the heating will start at approx. 06:15 and takes approx. 2 hours to reach 20°C.
+
+Scenarion B)
+
+![standard-10](https://user-images.githubusercontent.com/5056710/49443983-258b2600-f7ce-11e8-9453-84984ad31397.png)
+
+When the outdoor temperature is lower the room temperature is also lower in the morning because of the greater temperature difference and therefore the greater thermal loss.
+So the heating has to start earlier in the morning e.g. at approx. 04:30 and takes approx. 
