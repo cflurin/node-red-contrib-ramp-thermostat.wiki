@@ -48,4 +48,4 @@ In the morning the heating will start at approx. 06:15 and takes approx. 2 hours
 When the outdoor temperature is lower the room temperature is also lower in the morning because of the greater temperature difference and therefore the greater thermal loss.
 So the heating has to start earlier in the morning e.g. at approx. 04:30 and takes approx. 3.5 hours to reach 20°C  until approx. 08:00.
 
-In the evening the target is set to 18°C, that means the actual temperature decreases until 18°C, how long it takes depends on the house construction and on the outdoor temperature.
+In the evening the target is set to 18°C, that means the actual temperature decreases until 18°C, how long it takes, depends on the house construction and on the outdoor temperature. We want also to save energy during the night and not to reach the target temperature of 18°C as soon as possible.
