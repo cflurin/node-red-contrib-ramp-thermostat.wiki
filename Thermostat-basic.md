@@ -39,11 +39,13 @@ Scenarion A)
 
 ![standard 5](https://user-images.githubusercontent.com/5056710/49443975-202ddb80-f7ce-11e8-9c10-8f5ef0de43dd.png)
 
-In the morning the heating will start at approx. 06:15 and takes approx. 2 hours to reach 20°C.
+In the morning the heating will start at approx. 06:15 and takes approx. 2 hours to reach 20°C until 08:00.
 
 Scenarion B)
 
 ![standard-10](https://user-images.githubusercontent.com/5056710/49443983-258b2600-f7ce-11e8-9453-84984ad31397.png)
 
 When the outdoor temperature is lower the room temperature is also lower in the morning because of the greater temperature difference and therefore the greater thermal loss.
-So the heating has to start earlier in the morning e.g. at approx. 04:30 and takes approx. 
+So the heating has to start earlier in the morning e.g. at approx. 04:30 and takes approx. 3.5 hours to reach 20°C  until 08:00.
+
+In the evening the target is set to 18°C, that means the actual temperature decreases until 18°C or above.
