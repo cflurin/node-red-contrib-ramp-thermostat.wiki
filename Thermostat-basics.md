@@ -19,7 +19,7 @@ But the actual temperature is obviously not the same as the target, the actual t
 
 How long it takes, depends on the house construction and on the outdoor temperature. So the chart may look as follow:
  
-![basiconofftemp](https://user-images.githubusercontent.com/5056710/49441604-50be4700-f7c7-11e8-9838-0a988be90d36.png)
+![basiconofftemp](https://user-images.githubusercontent.com/5056710/49448732-c92e0380-f7d9-11e8-83b4-6eb01967c920.png)
 
 ## How does the ramp-thermostat work?
 
