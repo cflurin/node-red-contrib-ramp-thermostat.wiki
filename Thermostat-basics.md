@@ -1,4 +1,4 @@
-First let's see how a programmable (mechanical) thermostat works, generally you can set the day/night temperature and the start/end time. There are several types but the basic function is almost similar to all.
+First let's see how a programmable (mechanical) thermostat works, generally we can set the day/night temperature and the start/end time. There are several types but the basic function is almost similar to all.
 
 ![mechanicalthermostat](https://user-images.githubusercontent.com/5056710/49441963-5700f300-f7c8-11e8-97a6-866ce10ba42f.jpg)
 
