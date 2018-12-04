@@ -31,9 +31,9 @@ It works like a programmable thermostat with an additional ramp (gradient), gene
 
 Let's take a look at these two scenarios:
 
-**Scenario A:** outdoor temperature = 5°C (temperature difference indoor - outdoor is 15°C)
+**Scenario A:** outdoor temperature = 5°C (temperature difference indoor - outdoor = 15°C)
 
-**Scenario B:** outdoor temperature = -10°C (temperature difference indoor - outdoor is 30°C)
+**Scenario B:** outdoor temperature = -10°C (temperature difference indoor - outdoor = 30°C)
 
 ## Scenarion A) 
 
@@ -46,6 +46,6 @@ In the morning the heating will start at approx. 06:15 and takes approx. 2 hours
 ![standard-10](https://user-images.githubusercontent.com/5056710/49443983-258b2600-f7ce-11e8-9453-84984ad31397.png)
 
 When the outdoor temperature is lower the room temperature is also lower in the morning because of the greater temperature difference and therefore the greater thermal loss.
-So the heating has to start earlier in the morning e.g. at approx. 04:30 and takes approx. 3.5 hours to reach 20°C  until approx. 08:00.
+So the heating has to start earlier in the morning e.g. at approx. 04:30 and takes approx. 3.5 hours to reach 20°C  until approx. 08:00. `Our goal is to achieve a room temperature of 20°C at 08:00 independent of the outdoor temperature.`
 
-In the evening the target is set to 18°C, that means the actual temperature decreases until 18°C, how long it takes, depends on the house construction and on the outdoor temperature. We want also to save energy during the night and not to reach the target temperature of 18°C as soon as possible.
+In the evening the target is set to 18°C, that means the actual temperature decreases until 18°C. How long it takes, depends on the house construction and on the outdoor temperature. We want also to save energy during the night and not to reach the target temperature of 18°C as soon as possible.
