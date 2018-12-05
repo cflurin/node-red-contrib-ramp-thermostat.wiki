@@ -17,7 +17,7 @@ This means that at 07:00 the target (setpoint) is set to 20°C until 19:00 where
 
 But the actual temperature is obviously not the same as the target, the actual temperature will increase/decrease until the actual temperature is equal to the target one.
 
-How long it takes, depends on the house construction and on the outdoor temperature. So the chart may look as follow:
+How long it takes, depends mostly on the heating system (radiator, floor heating, etc.), the house construction and on the outdoor temperature. So the chart may look as follow:
  
 ![basiconofftemp](https://user-images.githubusercontent.com/5056710/49448732-c92e0380-f7d9-11e8-83b4-6eb01967c920.png)
 
@@ -28,7 +28,7 @@ It works like a programmable thermostat with an additional ramp (gradient), gene
 ![standard](https://user-images.githubusercontent.com/5056710/49443971-1dcb8180-f7ce-11e8-9b32-ed1cc35d8db3.png)
 
 
-Let's take a look at these two scenarios:
+Let's take a look at these two scenarios for a typical example:
 
 - **Scenario A:** outdoor temperature = 5°C (temperature difference indoor - outdoor = 15°C)
 - **Scenario B:** outdoor temperature = -10°C (temperature difference indoor - outdoor = 30°C)
